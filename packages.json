@@ -82,5 +82,9 @@
   {
     "package": "latents",
     "url": "https://github.com/mohsaqr/latents"
+  },
+  {
+    "package": "genderdata",
+    "url": "https://github.com/lmullen/genderdata"
   }
 ]
